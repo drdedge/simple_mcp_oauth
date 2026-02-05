@@ -1,0 +1,11 @@
+# Local secrets/config
+services/demo_mcp/config.py
+
+# Runtime logs
+*stdout.log
+*stderr.log
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
