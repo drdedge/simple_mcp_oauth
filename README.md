@@ -1,5 +1,7 @@
 # Azure OAuth FastMCP Calculator (Minimal)
 
+**Status:** active
+
 Minimal FastMCP server secured with Azure OAuth (Microsoft Entra ID).
 
 ## What This Repo Contains
